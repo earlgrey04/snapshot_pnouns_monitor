@@ -1,0 +1,10 @@
+{
+  "functions": {
+    "pages/api/check-snapshot.js": {
+      "maxDuration": 30
+    }
+  },
+  "env": {
+    "MAKE_WEBHOOK_URL": "@make-webhook-url"
+  }
+}
